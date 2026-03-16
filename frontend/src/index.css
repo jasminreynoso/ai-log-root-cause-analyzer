@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  font-family: "IBM Plex Sans", ui-sans-serif, system-ui;
+  background: #0b1118;
+}
+
+.app-shell {
+  background: radial-gradient(circle at top, rgba(23, 162, 184, 0.15), transparent 45%),
+    linear-gradient(135deg, rgba(43, 76, 126, 0.2), transparent 55%),
+    #0b1118;
+}
+
+.grid-overlay {
+  background-size: 40px 40px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.table-row-hover {
+  transition: background 120ms ease, color 120ms ease;
+}
+
+.table-row-hover:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 999px;
+}
